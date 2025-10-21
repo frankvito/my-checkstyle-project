@@ -1,0 +1,1 @@
+# my-checkstyle-project
